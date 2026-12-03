@@ -1,0 +1,6 @@
+__pycache__/
+cron.log
+*.part.mp3
+episodes.json.tmp
+docs/audio/
+uploaded.json.tmp
